@@ -111,6 +111,30 @@
   border-color: rgb(229, 229, 229);
 }
 
+.swapping-title {
+  font-size: 28px;
+  display: inline-grid;
+  justify-items: start;
+}
+
+.swapping-title-sizer {
+  visibility: hidden;
+  grid-column-start: 1;
+  grid-row-start: 1;
+  white-space: nowrap;
+}
+
+.swapping-title-text {
+  grid-column-start: 1;
+  grid-row-start: 1;
+  width: 0;
+  white-space: nowrap;
+}
+
+.swapping-title-text [data-slot='swapping-text'] > span[aria-hidden='true'] > span:nth-child(n + 10) {
+  color: #facc15;
+}
+
 @media (max-width: 768px) {
   .menu-toggle-btn,
   .menu-close-btn {

@@ -1,9 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import {
-  RotatingText,
-  RotatingTextContainer,
-} from '@animate-ui/react/primitives/texts/rotating'
+import { SwappingText } from '@animate-ui/react/primitives/texts/swapping'
 import CloseIcon from '@mui/icons-material/Close'
 import GitHubIcon from '@mui/icons-material/GitHub'
 import LinkedInIcon from '@mui/icons-material/LinkedIn'
@@ -36,6 +33,7 @@ function Header() {
   const { t, i18n } = useTranslation()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const currentLanguage = i18n.resolvedLanguage || i18n.language
+  const titleWords = [t('header.title'), t('header.role')]
 
   const closeMenu = () => setIsMenuOpen(false)
 
@@ -53,16 +51,25 @@ function Header() {
   return (
     <header className="site-header">
       <h1>
-        <RotatingTextContainer
-          text={[t('header.title'), t('header.role')]}
-          align="start"
-          delay={2500}
-          duration={3000}
-          y={-24}
-          style={{ paddingBlock: 0 }}
-        >
-          <RotatingText />
-        </RotatingTextContainer>
+        <span className="swapping-title">
+          {titleWords.map((word) => (
+            <span
+              key={word}
+              aria-hidden="true"
+              className="swapping-title-sizer"
+            >
+              {word}
+            </span>
+          ))}
+          <span className="swapping-title-text">
+            <SwappingText
+              text={titleWords}
+              direction="up"
+              stagger={0.07}
+              duration={3500}
+            />
+          </span>
+        </span>
       </h1>
 
       <button
