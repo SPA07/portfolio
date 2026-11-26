@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "title": "Salvador Pineda"
+  },
+  "header": {
+    "title": "Salvador Pineda",
+    "role": "Frontend developer",
+    "languageLabel": "Seleccionar idioma",
+    "socialLabel": "Redes sociales",
+    "githubLabel": "Visitar perfil de GitHub",
+    "linkedinLabel": "Visitar perfil de LinkedIn",
+    "openMenuLabel": "Abrir menú",
+    "closeMenuLabel": "Cerrar menú"
+  },
+  "nav": {
+    "label": "Navegación principal",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "hire": "Contrátame"
+  }
+}
