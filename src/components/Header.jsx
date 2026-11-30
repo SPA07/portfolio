@@ -1,39 +1,21 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { SwappingText } from '@animate-ui/react/primitives/texts/swapping'
 import CloseIcon from '@mui/icons-material/Close'
-import GitHubIcon from '@mui/icons-material/GitHub'
-import LinkedInIcon from '@mui/icons-material/LinkedIn'
 import MenuIcon from '@mui/icons-material/Menu'
 import { SUPPORTED_LANGUAGES } from '../i18n'
 
 const NAV_SECTIONS = [
   { id: 'about', labelKey: 'nav.about' },
+  { id: 'work', labelKey: 'nav.work' },
+  { id: 'skills', labelKey: 'nav.skills'},
   { id: 'projects', labelKey: 'nav.projects' },
   { id: 'contact', labelKey: 'nav.contact' },
-  { id: 'hire', labelKey: 'nav.hire'}
-]
-
-const SOCIAL_LINKS = [
-  {
-    id: 'github',
-    href: 'https://github.com/SPA07',
-    labelKey: 'header.githubLabel',
-    Icon: GitHubIcon,
-  },
-  {
-    id: 'linkedin',
-    href: 'https://www.linkedin.com/',
-    labelKey: 'header.linkedinLabel',
-    Icon: LinkedInIcon,
-  },
 ]
 
 function Header() {
   const { t, i18n } = useTranslation()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const currentLanguage = i18n.resolvedLanguage || i18n.language
-  const titleWords = [t('header.title'), t('header.role')]
 
   const closeMenu = () => setIsMenuOpen(false)
 
@@ -50,28 +32,6 @@ function Header() {
 
   return (
     <header className="site-header">
-      <h1>
-        <span className="swapping-title">
-          {titleWords.map((word) => (
-            <span
-              key={word}
-              aria-hidden="true"
-              className="swapping-title-sizer"
-            >
-              {word}
-            </span>
-          ))}
-          <span className="swapping-title-text">
-            <SwappingText
-              text={titleWords}
-              direction="up"
-              stagger={0.07}
-              duration={3500}
-            />
-          </span>
-        </span>
-      </h1>
-
       <button
         type="button"
         className="menu-toggle-btn"
@@ -119,25 +79,6 @@ function Header() {
         </nav>
 
         <div className="header-actions">
-          <div
-            role="group"
-            aria-label={t('header.socialLabel')}
-            className="social-links"
-          >
-            {SOCIAL_LINKS.map(({ id, href, labelKey, Icon }) => (
-              <a
-                key={id}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t(labelKey)}
-                className="social-link"
-              >
-                <Icon fontSize="small" aria-hidden="true" />
-              </a>
-            ))}
-          </div>
-
           <div
             role="group"
             aria-label={t('header.languageLabel')}

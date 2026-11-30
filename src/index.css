@@ -1,6 +1,14 @@
 :root {
   background-color: rgb(32, 32, 32);
   color: rgb(229, 229, 229);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
 }
 
 .site-header {
@@ -20,7 +28,7 @@
 }
 
 .header-nav {
-  margin-inline: auto;
+  margin-inline: 0;
 }
 
 .menu-toggle-btn,
@@ -111,10 +119,32 @@
   border-color: rgb(229, 229, 229);
 }
 
+.about-section {
+  padding: clamp(3rem, 9vh, 6.5rem) 1.5rem clamp(4rem, 11vh, 7.5rem);
+}
+
+.about-container {
+  max-width: 1120px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(2rem, 5vw, 3.5rem);
+}
+
+.about-title {
+  margin: 0;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: rgb(245, 245, 242);
+}
+
 .swapping-title {
-  font-size: 28px;
+  font-size: clamp(1.65rem, 6.4vw, 5.25rem);
   display: inline-grid;
-  justify-items: start;
+  justify-items: center;
 }
 
 .swapping-title-sizer {
@@ -127,7 +157,6 @@
 .swapping-title-text {
   grid-column-start: 1;
   grid-row-start: 1;
-  width: 0;
   white-space: nowrap;
 }
 
@@ -135,10 +164,54 @@
   color: #facc15;
 }
 
+.about-content {
+  width: min(100%, 38rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.about-eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(250, 204, 21, 0.85);
+}
+
+.about-lead {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: rgb(245, 245, 242);
+}
+
+.about-bio {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: rgb(163, 163, 163);
+}
+
+.about-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: rgb(120, 120, 120);
+}
+
 @media (max-width: 768px) {
   .menu-toggle-btn,
   .menu-close-btn {
     display: inline-flex;
+  }
+
+  .menu-toggle-btn {
+    margin-left: auto;
   }
 
   .menu-backdrop {
@@ -150,6 +223,7 @@
   }
 
   .header-menu {
+    display: flex;
     position: fixed;
     top: 0;
     right: 0;

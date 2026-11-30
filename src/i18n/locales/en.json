@@ -3,8 +3,6 @@
     "title": "Salvador Pineda"
   },
   "header": {
-    "title": "Salvador Pineda",
-    "role": "Frontend developer",
     "languageLabel": "Select language",
     "socialLabel": "Social links",
     "githubLabel": "Visit GitHub profile",
@@ -12,11 +10,20 @@
     "openMenuLabel": "Open menu",
     "closeMenuLabel": "Close menu"
   },
+  "about": {
+    "title": "Salvador Pineda",
+    "role": "Frontend developer",
+    "eyebrow": "FRONTEND ENGINEER · MICRO-FRONTENDS & DESIGN SYSTEMS",
+    "lead": "I build scalable web applications with precision in every detail. Focused on modern frontend solutions with React, TypeScript, micro-frontends, and maintainable component systems.",
+    "bio": "Focused on frontend architecture, micro-frontends, and maintainable component systems with React, TypeScript, and Lit, prioritizing performance and delivery quality.",
+    "meta": "Mexico · GMT-6"
+  },
   "nav": {
-    "label": "MAIN NAVIGATION",
-    "about": "ABOUT",
-    "projects": "PROJECTS",
-    "contact": "CONTACT",
-    "hire": "HIRE ME"
+    "label": "Main navigation",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "skills": "Skills",
+    "work": "Work"
   }
 }
