@@ -21,9 +21,127 @@
   "nav": {
     "label": "Main navigation",
     "about": "About",
-    "projects": "Projects",
-    "contact": "Contact",
+    "work": "Work",
     "skills": "Skills",
-    "work": "Work"
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Professional Experience",
+    "role": "Software Engineer",
+    "company": "BBVA (via Babel)",
+    "period": "01/2023 – Present",
+    "location": "Mexico City",
+    "highlights": [
+      {
+        "title": "Account Management Microfrontend Enrichment",
+        "description": "Refactored and enhanced the Account Management microfrontend for BBVA Empresas, optimizing UI performance, state management, and rendering speed. Integrated intraday transaction downloads and advanced concept filtering, while automating testing and deployment workflows using GitHub Actions and semantic versioning."
+      },
+      {
+        "title": "Bulk Transfer Reporting & Data Export Engine",
+        "description": "Developed a corporate data export module for Business Banking by converting Figma designs into Lit Web Components, enabling users to generate CSV and TXT bulk transfer reports for on-the-go financial auditing, backed by unit tests, technical documentation, and semantic release versioning."
+      },
+      {
+        "title": "Agile Leadership & Process Improvement",
+        "description": "Acted as Scrum Master / Agile Lead alongside frontend duties: facilitated daily stand-ups, sprint planning, and retrospectives, helping remove technical blockers and aligning cross-functional teams to boost sprint delivery efficiency."
+      },
+      {
+        "title": "Dynamic CVV & Enterprise Digital Card",
+        "description": "Architected and built the Dynamic CVV microfrontend from scratch for BBVA Empresas, delivering a secure and scalable solution for time-sensitive CVV generation. Led the end-to-end frontend implementation, integrating API-driven tokenization, real-time security controls, and reusable microfrontend components within the corporate banking ecosystem."
+      },
+      {
+        "title": "Business Continuity & Read-Only Fallback Engine",
+        "description": "Engineered a resilient read-only mode for BBVA Empresas during backend host outages, enabling corporate clients to view cached balances and transaction history (T-1) through graceful UI degradation, maintaining app availability and preventing operational downtime for enterprise users."
+      }
+    ],
+    "credentials": {
+      "educationLabel": "Education",
+      "education": "Bachelor’s in Computer Engineering — UTEL",
+      "certificatesLabel": "Certificates",
+      "certificates": [
+        "Frontend development with React",
+        "Secure development (OWASP)",
+        "Scrum Developer Certified (SDC®)",
+        "Scrum Master Certified (SMC®)"
+      ],
+      "languagesLabel": "Languages",
+      "languages": [
+        "Spanish — Native",
+        "English — B2"
+      ]
+    }
+  },
+  "skills": {
+    "eyebrow": "Capabilities",
+    "title": "Skills & Stack",
+    "categories": [
+      {
+        "title": "Frontend",
+        "items": [
+          "React.js (SSR/ISR)",
+          "Redux / Redux Toolkit",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Lit",
+          "Polymer",
+          "Web Components (Custom Elements, Shadow DOM)",
+          "Micro-frontend Architecture",
+          "Reusable Component Libraries",
+          "Tailwind CSS",
+          "Sass",
+          "Responsive Design",
+          "Cross-browser Compatibility",
+          "Performance & Memory Optimization (Code Splitting, Lazy Loading, Profiling)"
+        ]
+      },
+      {
+        "title": "CI/CD, Version Control & DevOps",
+        "items": [
+          "Git",
+          "GitHub",
+          "GitHub Actions",
+          "Bitbucket",
+          "Jenkins",
+          "GitFlow",
+          "Trunk-Based Development"
+        ]
+      },
+      {
+        "title": "Testing, Quality Engineering & Practices",
+        "items": [
+          "Unit & End-to-End (E2E) Testing",
+          "Jest",
+          "Mocha",
+          "Chai",
+          "Cucumber (Gherkin / BDD)",
+          "SonarQube (Quality Gates)",
+          "Test Automation",
+          "Code Coverage Optimization",
+          "Peer Code Reviews",
+          "Agile / Scrum"
+        ]
+      },
+      {
+        "title": "AI-Assisted Productivity & Workflow Optimization",
+        "items": [
+          "GitHub Copilot (Multi-Model: Claude & GPT-mini)",
+          "AI-Accelerated Unit Testing & Refactoring",
+          "Complex Logic & Algorithmic Reasoning",
+          "Context-Driven Prompt Engineering",
+          "Automated Code Cleanup",
+          "IDE-Integrated Efficiency Tools"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s build something together.",
+    "availability": "Available for remote, hybrid, and B2B opportunities.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "locationValue": "Mexico City"
   }
 }

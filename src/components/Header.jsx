@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import {
+  Highlight,
+  HighlightItem,
+} from '@animate-ui/react/primitives/effects/highlight'
 import CloseIcon from '@mui/icons-material/Close'
 import MenuIcon from '@mui/icons-material/Menu'
 import { SUPPORTED_LANGUAGES } from '../i18n'
@@ -68,13 +72,26 @@ function Header() {
 
         <nav aria-label={t('nav.label')} className="header-nav">
           <ul className="nav-list">
-            {NAV_SECTIONS.map(({ id, labelKey }) => (
-              <li key={id}>
-                <a href={`#${id}`} className="nav-link" onClick={closeMenu}>
-                  {t(labelKey)}
-                </a>
-              </li>
-            ))}
+            <Highlight
+              controlledItems
+              exitDelay={200}
+              hover={false}
+              defaultValue={NAV_SECTIONS[0]?.id}
+              className="nav-highlight-pill"
+            >
+              {NAV_SECTIONS.map(({ id, labelKey }) => (
+                <HighlightItem
+                  key={id}
+                  as="li"
+                  value={id}
+                  className="nav-list-item"
+                >
+                  <a href={`#${id}`} className="nav-link" onClick={closeMenu}>
+                    {t(labelKey)}
+                  </a>
+                </HighlightItem>
+              ))}
+            </Highlight>
           </ul>
         </nav>
 

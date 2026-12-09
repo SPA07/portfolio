@@ -20,11 +20,128 @@
   },
   "nav": {
     "label": "Navegación principal",
-    "work": "Experiencia",
     "about": "Sobre mí",
+    "work": "Experiencia",
+    "skills": "Skills",
     "projects": "Proyectos",
-    "contact": "Contacto",
-    "skills": "Skills"
-    
+    "contact": "Contacto"
+  },
+  "experience": {
+    "eyebrow": "Experiencia",
+    "title": "Experiencia Profesional",
+    "role": "Software Engineer",
+    "company": "BBVA (vía Babel)",
+    "period": "01/2023 – Presente",
+    "location": "Ciudad de México",
+    "highlights": [
+      {
+        "title": "Enriquecimiento de Microfrontend de Gestión de Cuentas",
+        "description": "Refactorización y mejora del microfrontend de Gestión de Cuentas para BBVA Empresas, optimizando el rendimiento de la UI, la gestión de estado y la velocidad de renderizado. Integración de descargas de movimientos intradía y filtrado avanzado por concepto, automatizando pruebas y despliegues con GitHub Actions y versionado semántico."
+      },
+      {
+        "title": "Reportes de Transferencias Masivas y Motor de Exportación",
+        "description": "Desarrollo de un módulo corporativo de exportación de datos para Banca Empresarial convirtiendo diseños de Figma en Web Components con Lit, permitiendo generar reportes masivos en CSV y TXT para auditoría financiera, respaldado por pruebas unitarias, documentación técnica y versionado semántico."
+      },
+      {
+        "title": "Liderazgo Ágil y Mejora de Procesos",
+        "description": "Desempeño como Scrum Master / Agile Lead en paralelo a tareas frontend: facilitación de daily stand-ups, sprint planning y retrospectivas, ayudando a remover bloqueos técnicos y alineando equipos multidisciplinarios para mejorar la eficiencia de entrega."
+      },
+      {
+        "title": "CVV Dinámico y Tarjeta Digital Empresarial",
+        "description": "Arquitectura y construcción desde cero del microfrontend de CVV Dinámico para BBVA Empresas, ofreciendo una solución segura y escalable para la generación temporal de CVV. Liderazgo de la implementación frontend de extremo a extremo, integrando tokenización por API, controles de seguridad en tiempo real y componentes reutilizables."
+      },
+      {
+        "title": "Continuidad de Negocio y Modo Solo Lectura",
+        "description": "Desarrollo de un modo resiliente de solo lectura para BBVA Empresas ante caídas de servicios backend, permitiendo a clientes corporativos consultar saldos en caché e historial de movimientos (T-1) mediante degradación elegante de la UI, manteniendo la disponibilidad de la aplicación."
+      }
+    ],
+    "credentials": {
+      "educationLabel": "Educación",
+      "education": "Ingeniería en Computación — UTEL",
+      "certificatesLabel": "Certificados",
+      "certificates": [
+        "Desarrollo Frontend con React",
+        "Desarrollo Seguro (OWASP)",
+        "Scrum Developer Certified (SDC®)",
+        "Scrum Master Certified (SMC®)"
+      ],
+      "languagesLabel": "Idiomas",
+      "languages": [
+        "Español — Nativo",
+        "Inglés — B2"
+      ]
+    }
+  },
+  "skills": {
+    "eyebrow": "Capacidades",
+    "title": "Skills y Stack",
+    "categories": [
+      {
+        "title": "Frontend",
+        "items": [
+          "React.js (SSR/ISR)",
+          "Redux / Redux Toolkit",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Lit",
+          "Polymer",
+          "Web Components (Custom Elements, Shadow DOM)",
+          "Arquitectura Micro-frontend",
+          "Librerías de Componentes Reutilizables",
+          "Tailwind CSS",
+          "Sass",
+          "Diseño Responsivo",
+          "Compatibilidad Cross-browser",
+          "Optimización de Rendimiento y Memoria (Code Splitting, Lazy Loading, Profiling)"
+        ]
+      },
+      {
+        "title": "CI/CD, Control de Versiones y DevOps",
+        "items": [
+          "Git",
+          "GitHub",
+          "GitHub Actions",
+          "Bitbucket",
+          "Jenkins",
+          "GitFlow",
+          "Trunk-Based Development"
+        ]
+      },
+      {
+        "title": "Testing, Ingeniería de Calidad y Prácticas",
+        "items": [
+          "Pruebas Unitarias y End-to-End (E2E)",
+          "Jest",
+          "Mocha",
+          "Chai",
+          "Cucumber (Gherkin / BDD)",
+          "SonarQube (Quality Gates)",
+          "Automatización de Pruebas",
+          "Optimización de Cobertura de Código",
+          "Peer Code Reviews",
+          "Agile / Scrum"
+        ]
+      },
+      {
+        "title": "Productividad Asistida por IA y Flujo de Trabajo",
+        "items": [
+          "GitHub Copilot (Multi-Modelo: Claude y GPT-mini)",
+          "Pruebas Unitarias y Refactorización Aceleradas con IA",
+          "Lógica Compleja y Razonamiento Algorítmico",
+          "Prompt Engineering Orientado a Contexto",
+          "Limpieza Automatizada de Código",
+          "Herramientas de Eficiencia Integradas en IDE"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Construyamos algo juntos.",
+    "availability": "Disponible para oportunidades remotas, híbridas y B2B.",
+    "emailLabel": "Correo",
+    "phoneLabel": "Teléfono",
+    "locationLabel": "Ubicación",
+    "locationValue": "Ciudad de México"
   }
 }
